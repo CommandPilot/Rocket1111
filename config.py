@@ -1,11 +1,5 @@
-from pyrogram import Client
+import os
 
-api_id = int(input("Enter API_ID: "))
-api_hash = input("Enter API_HASH: ")
-bot_token = input("Enter BOT_TOKEN: ")
-
-app = Client("StarkBot", api_id=api_id, api_hash=api_hash, bot_token=bot_token)
-app.start()
-print("✅ New session created successfully!")
-app.stop()
-
+api_id = int(os.getenv("API_ID"))
+api_hash = os.getenv("API_HASH")
+bot_token = os.getenv("BOT_TOKEN")

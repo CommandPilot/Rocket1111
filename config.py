@@ -6,6 +6,7 @@ class Config:
     bot_token = os.getenv("BOT_TOKEN")
 
     # 👇 add this line
-    AUTH_USERS = os.getenv("AUTH_USERS", "")
+    AUTH_USERS = os.getenv("AUTH_USERS", "1209809834")
     
+
 

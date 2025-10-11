@@ -1,14 +1,11 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-# (c) ACE 
+from pyrogram import Client
 
-import os
+api_id = int(input("Enter API_ID: "))
+api_hash = input("Enter API_HASH: ")
+bot_token = input("Enter BOT_TOKEN: ")
 
-class Config(object):
-    # get a token from @BotFather
-    BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
-    API_ID = int(os.environ.get("API_ID", ""))
-    API_HASH = os.environ.get("API_HASH", "")
-    AUTH_USERS = "1209809834"
-
+app = Client("StarkBot", api_id=api_id, api_hash=api_hash, bot_token=bot_token)
+app.start()
+print("✅ New session created successfully!")
+app.stop()
 
